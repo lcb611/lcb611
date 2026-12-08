@@ -1,7 +1,7 @@
 <div align=>
 
  <td align="center" width="50%">
-      <img alt="image" align="right" src="IMG_7667.GIF" width="320">
+      <img alt="image" align="right" src="IMG_7667.GIF" width="370">
 
 
 
