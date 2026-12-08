@@ -24,4 +24,4 @@ call me ****nika , moskva**** or veillsowwa - ****so4****sp6so9
 
 ---
 	
-<img alt="image" src="ohio tired.png" width="76"> i luv my bros go follow my [hong lu](https://github.com/vilkastepselnaya ) .!
+<img alt="image" src="ohio tired.png" width="76"> i luv my bros go follow my [hong lu](https://github.com/vilkashtepselnaya ) .!
