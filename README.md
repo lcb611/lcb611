@@ -13,7 +13,7 @@ call me ****nika , moskva**** or veillsowwa - ****so4****sp6so9
 
 </br>
 
-[basic dni](https://dni-criteria.carrd.co/)
+[basic dni](https://dni-criteria.carrd.co/)  + lcb35 imsososorry.....
 
 </br>
 
@@ -24,4 +24,4 @@ call me ****nika , moskva**** or veillsowwa - ****so4****sp6so9
 
 ---
 	
-<img alt="image" src="ohio tired.png" width="76"> i luv my bros go follow my [hong lu](https://github.com/vilkashtepselnaya ) .!
+<img alt="image" src="ohio tired.png" width="76"> i luv my bros go follow my [yi sang](https://github.com/vilkashtepselnaya ) .!
